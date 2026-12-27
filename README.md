@@ -1,8 +1,7 @@
 # skillu
 
-<!-- skills:inicio -->
-| Skill | Quando usar |
+| Skill | Resumo|
 |---|---|
-| [ruleset-config](skills/ruleset-config/SKILL.md) | Use quando o usuário chamar /ruleset-config seguido do nome de um repositório, ou pedir para criar uma ruleset de proteção da branch main em um repositório do GitHub. |
-| [sdd-init](skills/sdd-init/SKILL.md) | Instala o padrão de Spec-Driven Development (constitution em documentos por fase, ADRs, variâncias, regras com IDs RN/AQ/ADR/VAR/PD/RP/CS e modelos de spec, plan e tasks) no projeto atual e adapta os documentos à stack e ao contexto dele. Use quando o usuário chamar /sdd-init ou pedir para configurar, instalar ou iniciar SDD / spec-driven development em um projeto. |
-<!-- skills:fim -->
+| [design-craft](design-craft/SKILL.md) | Skill de design de produto para criar, revisar e polir landing pages, apps, dashboards, produtos de IA, design systems e peças de marca. Prioriza UX e clareza, depois contenção visual e fundamentos (hierarquia, espaçamento, tipografia, cores, sombras). Use ao pedir para desenhar, redesenhar, criticar ou deixar uma interface mais profissional, ou em dúvidas de UI/CSS/Tailwind. |
+| [ruleset-config](ruleset-config/SKILL.md) | Cria uma ruleset de proteção da branch `main` em um repositório do GitHub. Use com `/ruleset-config <repositório>` ou ao pedir para proteger a `main`. |
+| [sdd-init](sdd-init/SKILL.md) | Instala o padrão de Spec-Driven Development no projeto atual (constitution por fase, ADRs, variâncias, regras com IDs RN/AQ/ADR/VAR/PD/RP/CS e modelos de spec, plan e tasks) e adapta os documentos à stack do projeto. Use com `/sdd-init` ou ao pedir para configurar SDD. |
