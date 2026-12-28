@@ -1,0 +1,38 @@
+{
+  "titulo": "Portal de documentos · AWS",
+  "nos": [
+    {"id": "user", "tipo": "ator", "titulo": "Usuário", "coluna": 0, "linha": 1},
+    {"id": "cdn", "icone": "cloudfront", "titulo": "CloudFront", "coluna": 1, "linha": 1},
+    {"id": "front", "icone": "s3", "titulo": "S3", "texto": "site estático", "coluna": 1, "linha": 0},
+    {"id": "cog", "icone": "cognito", "titulo": "Cognito", "texto": "login e JWT", "coluna": 1, "linha": 2},
+    {"id": "alb", "icone": "elb", "titulo": "ALB", "texto": "sub-rede pública", "coluna": 2, "linha": 1},
+    {"id": "api", "icone": "fargate", "titulo": "API", "texto": "ECS Fargate", "coluna": 3, "linha": 1},
+    {"id": "worker", "icone": "fargate", "titulo": "Worker OCR", "texto": "ECS Fargate", "coluna": 3, "linha": 2},
+    {"id": "rds", "icone": "rds", "titulo": "RDS", "texto": "PostgreSQL 16", "coluna": 4, "linha": 1},
+    {"id": "redis", "icone": "redis", "titulo": "Redis", "texto": "cache", "coluna": 4, "linha": 0},
+    {"id": "docs", "icone": "s3", "titulo": "S3", "texto": "documentos", "coluna": 5, "linha": 2},
+    {"id": "fila", "icone": "sqs", "titulo": "SQS", "texto": "ocr-pendente", "coluna": 5, "linha": 1}
+  ],
+  "grupos": [
+    {"id": "vpc", "titulo": "VPC", "icone": "vpc", "nos": ["alb", "priv"]},
+    {"id": "priv", "titulo": "Sub-rede privada", "nos": ["api", "worker", "rds", "redis"]}
+  ],
+  "ligacoes": [
+    {"de": "user", "para": "cdn", "rotulo": "HTTPS"},
+    {"de": "cdn", "para": "front"},
+    {"de": "user", "para": "cog", "rotulo": "login"},
+    {"de": "cdn", "para": "alb", "rotulo": "/api"},
+    {"de": "alb", "para": "api"},
+    {"de": "api", "para": "rds"},
+    {"de": "api", "para": "redis"},
+    {"de": "api", "para": "fila", "rotulo": "enfileira", "estilo": "tracejada"},
+    {"de": "fila", "para": "worker", "rotulo": "consome", "estilo": "tracejada"},
+    {"de": "worker", "para": "docs", "rotulo": "lê e grava"},
+    {"de": "worker", "para": "rds"}
+  ],
+  "notas": [
+    {"titulo": "CloudWatch", "texto": "logs e métricas de todos os serviços", "icone": "cloudwatch"},
+    {"titulo": "Terraform", "texto": "toda a infra versionada em infra/", "icone": "terraform", "estilo": "cinza"}
+  ],
+  "rodape": {"icones": ["aws"], "titulo": "sa-east-1", "texto": "· 2 zonas de disponibilidade"}
+}
