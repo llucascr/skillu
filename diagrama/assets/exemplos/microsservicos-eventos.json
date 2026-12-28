@@ -1,0 +1,32 @@
+{
+  "titulo": "Loja · pedidos e pagamentos orientados a eventos",
+  "nos": [
+    {"id": "cliente", "tipo": "ator", "titulo": "Cliente", "coluna": 0, "linha": 1},
+    {"id": "web", "icone": "react", "titulo": "Web", "texto": "SPA em React", "coluna": 1, "linha": 1},
+    {"id": "gw", "icone": "nginx", "titulo": "API Gateway", "texto": "TLS · rate limit", "coluna": 2, "linha": 1},
+    {"id": "auth", "icone": "keycloak", "titulo": "Keycloak", "texto": "OIDC · JWT", "coluna": 2, "linha": 0},
+    {"id": "pedidos", "icone": "spring", "tipo": "modulo", "titulo": "Pedidos", "texto": "REST · 8081", "coluna": 3, "linha": 0},
+    {"id": "catalogo", "icone": "nodejs", "tipo": "modulo", "titulo": "Catálogo", "texto": "REST · 8082", "coluna": 3, "linha": 1},
+    {"id": "pagamentos", "icone": "go", "tipo": "modulo", "titulo": "Pagamentos", "texto": "consumer", "coluna": 3, "linha": 2},
+    {"id": "db_ped", "icone": "postgresql", "titulo": "PostgreSQL", "texto": "pedidos", "coluna": 4, "linha": 0},
+    {"id": "db_cat", "icone": "mongodb", "titulo": "MongoDB", "texto": "catalogo", "coluna": 4, "linha": 1},
+    {"id": "kafka", "icone": "kafka", "titulo": "Kafka", "texto": "pedido.criado", "coluna": 5, "linha": 1},
+    {"id": "stripe", "icone": "stripe", "titulo": "Stripe", "texto": "API externa", "coluna": 5, "linha": 2.2}
+  ],
+  "grupos": [
+    {"titulo": "Cluster Kubernetes", "icone": "kubernetes", "nos": ["pedidos", "catalogo", "pagamentos"]}
+  ],
+  "ligacoes": [
+    {"de": "cliente", "para": "web"},
+    {"de": "web", "para": "gw", "rotulo": "HTTPS"},
+    {"de": "gw", "para": "auth", "rotulo": "valida token"},
+    {"de": "gw", "para": "pedidos"},
+    {"de": "gw", "para": "catalogo"},
+    {"de": "pedidos", "para": "db_ped"},
+    {"de": "catalogo", "para": "db_cat"},
+    {"de": "pedidos", "para": "kafka", "rotulo": "publica", "estilo": "tracejada"},
+    {"de": "kafka", "para": "pagamentos", "rotulo": "consome", "estilo": "tracejada"},
+    {"de": "pagamentos", "para": "stripe", "rotulo": "cobrança"}
+  ],
+  "rodape": {"icones": ["docker", "kubernetes"], "titulo": "3 serviços", "texto": "· um banco por serviço · deploy via Helm"}
+}

@@ -1,0 +1,45 @@
+{
+  "titulo": "CondoFácil · aplicação de console + PostgreSQL",
+  "nos": [
+    {"id": "sindico", "tipo": "ator", "titulo": "Síndico", "coluna": 0, "linha": 0.5},
+    {"id": "morador", "tipo": "ator", "titulo": "Morador", "coluna": 0, "linha": 2.5},
+    {"id": "menu_s", "tipo": "menu", "titulo": "Menu do síndico", "coluna": 1, "linha": 0.5},
+    {"id": "menu_m", "tipo": "terminal", "titulo": "Menu do morador", "coluna": 1, "linha": 2.5},
+    {"id": "main", "icone": "java", "titulo": "Main", "texto": "menu 1 Síndico / 2 Morador", "coluna": 2, "linha": 1.5},
+    {"id": "cadastro", "tipo": "tabela", "titulo": "tabelas\nunidades · moradores\náreas", "coluna": 2, "linha": 0},
+    {"id": "reservas", "titulo": "Reservas", "texto": "R2 · R4", "coluna": 3, "linha": 0},
+    {"id": "rateio", "titulo": "Rateio e cobrança", "texto": "R3 · R4", "coluna": 3, "linha": 1},
+    {"id": "sorteio", "titulo": "Sorteio de datas", "texto": "diferencial", "destaque": true, "coluna": 3, "linha": 2},
+    {"id": "relatorios", "titulo": "Relatórios", "texto": "R6", "coluna": 3, "linha": 3},
+    {"id": "t_reservas", "tipo": "tabela", "titulo": "tabela\nreservas", "coluna": 4, "linha": 0},
+    {"id": "t_cobrancas", "tipo": "tabela", "titulo": "tabelas\ndespesas · cobranças", "coluna": 4, "linha": 1},
+    {"id": "t_sorteios", "tipo": "tabela", "titulo": "tabela\nsorteios", "coluna": 4, "linha": 2},
+    {"id": "txt", "tipo": "arquivo", "titulo": "relatorios/*.txt", "coluna": 4, "linha": 3},
+    {"id": "pg", "icone": "postgresql", "titulo": "PostgreSQL", "texto": "banco condofacil", "coluna": 5, "linha": 1}
+  ],
+  "ligacoes": [
+    {"de": "sindico", "para": "menu_s"},
+    {"de": "morador", "para": "menu_m"},
+    {"de": "menu_s", "para": "main"},
+    {"de": "menu_m", "para": "main"},
+    {"de": "main", "para": "cadastro"},
+    {"de": "cadastro", "para": "pg", "saida": "cima", "entrada": "cima"},
+    {"de": "main", "para": "reservas"},
+    {"de": "main", "para": "rateio"},
+    {"de": "main", "para": "sorteio"},
+    {"de": "main", "para": "relatorios"},
+    {"de": "reservas", "para": "t_reservas"},
+    {"de": "rateio", "para": "t_cobrancas"},
+    {"de": "sorteio", "para": "t_sorteios"},
+    {"de": "relatorios", "para": "txt"},
+    {"de": "t_reservas", "para": "pg"},
+    {"de": "t_cobrancas", "para": "pg"},
+    {"de": "t_sorteios", "para": "pg"}
+  ],
+  "notas": [
+    {"titulo": "Repositório JDBC · R5", "texto": "um banco condofacil, uma tabela por tipo de dado; tudo volta ao abrir", "estilo": "cinza", "simbolo": "banco"},
+    {"titulo": "Recusa com motivo", "texto": "pedido indevido volta como “Recusado: …”", "estilo": "tracejada"},
+    {"titulo": "Testes JUnit 5", "texto": "mvn test · cada exemplo do canvas vira teste", "icone": "junit"}
+  ],
+  "rodape": {"icone": "java", "titulo": "Java 21", "texto": "· sem framework · PostgreSQL via JDBC (Docker Compose)"}
+}
