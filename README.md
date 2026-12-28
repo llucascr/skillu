@@ -2,6 +2,7 @@
 
 | Skill | Resumo|
 |---|---|
+| [canvas-pitch](canvas-pitch/SKILL.md) | Responde às perguntas de um canvas de projeto ou pitch a partir do contexto da conversa e entrega um Word simples, em preto e branco. Segue o Canvas de recorte de 8 blocos ou qualquer outro canvas enviado em foto, PDF ou texto, e pergunta o que faltar em vez de inventar. Use com `/canvas-pitch`, com ou sem texto, ou ao enviar um canvas para preencher. |
 | [design-craft](design-craft/SKILL.md) | Skill de design de produto para criar, revisar e polir landing pages, apps, dashboards, produtos de IA, design systems e peças de marca. Prioriza UX e clareza, depois contenção visual e fundamentos (hierarquia, espaçamento, tipografia, cores, sombras). Use ao pedir para desenhar, redesenhar, criticar ou deixar uma interface mais profissional, ou em dúvidas de UI/CSS/Tailwind. |
 | [diagrama](diagrama/SKILL.md) | Cria diagramas técnicos de aplicações (arquitetura, componentes, infraestrutura, fluxo de dados) em um estilo sóbrio e fixo, com os ícones oficiais das tecnologias, e entrega PNG e SVG. Use com `/diagrama`, com ou sem descrição, ou ao pedir para desenhar a arquitetura de um sistema. |
 | [ruleset-config](ruleset-config/SKILL.md) | Cria uma ruleset de proteção da branch `main` em um repositório do GitHub. Use com `/ruleset-config <repositório>` ou ao pedir para proteger a `main`. |

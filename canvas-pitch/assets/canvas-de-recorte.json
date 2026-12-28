@@ -1,0 +1,208 @@
+{
+  "titulo": "Canvas de recorte",
+  "subtitulo": "",
+  "cabecalho": [
+    {
+      "campo": "Grupo nº",
+      "resposta": ""
+    },
+    {
+      "campo": "Nome do projeto",
+      "resposta": ""
+    },
+    {
+      "campo": "Integrantes",
+      "resposta": ""
+    },
+    {
+      "campo": "Problema",
+      "resposta": ""
+    },
+    {
+      "campo": "Desafio",
+      "resposta": ""
+    }
+  ],
+  "blocos": [
+    {
+      "titulo": "Problema em uma frase",
+      "itens": [
+        {
+          "campo": "Quem",
+          "resposta": ""
+        },
+        {
+          "campo": "Sofre quando",
+          "resposta": ""
+        },
+        {
+          "campo": "E isso importa porque",
+          "resposta": ""
+        }
+      ]
+    },
+    {
+      "titulo": "Público e o momento em que sofre",
+      "itens": [
+        {
+          "pergunta": "Quem é a pessoa? (idade, rotina, como usa o app)",
+          "resposta": "",
+          "linhas_vazias": 3
+        },
+        {
+          "pergunta": "Em que momento ela sofre?",
+          "resposta": "",
+          "linhas_vazias": 3
+        }
+      ]
+    },
+    {
+      "titulo": "MVP: o que vamos mostrar funcionando",
+      "itens": [
+        {
+          "pergunta": "Se tivessem só 20 minutos, o que mostrariam?",
+          "resposta": "",
+          "linhas_vazias": 4
+        },
+        {
+          "pergunta": "Momento central da demonstração:",
+          "resposta": "",
+          "linhas_vazias": 2
+        }
+      ]
+    },
+    {
+      "titulo": "O que fica de fora",
+      "itens": [
+        {
+          "pergunta": "O que foi cortado e não aparece na demo?",
+          "resposta": "",
+          "linhas_vazias": 5
+        }
+      ]
+    },
+    {
+      "titulo": "Regra de decisão, versão 1",
+      "itens": [
+        {
+          "campo": "SE",
+          "resposta": ""
+        },
+        {
+          "campo": "E",
+          "resposta": ""
+        },
+        {
+          "campo": "ENTÃO",
+          "resposta": ""
+        },
+        {
+          "pergunta": "O que a pessoa faz? Quem é avisado?",
+          "resposta": "",
+          "linhas_vazias": 3
+        },
+        {
+          "pergunta": "Onde a regra fica (componente)?",
+          "opcoes": [
+            "App do cliente",
+            "Servidor",
+            "Serviço antifraude",
+            "Outro"
+          ],
+          "marcadas": []
+        }
+      ]
+    },
+    {
+      "titulo": "Segurança x facilidade",
+      "itens": [
+        {
+          "pergunta": "Onde a solução do grupo fica?",
+          "escala": {
+            "de": "Proteção demais",
+            "ate": "Proteção de menos",
+            "pontos": 5,
+            "marca": null
+          }
+        },
+        {
+          "pergunta": "Se a regra barrar um uso legítimo, o que acontece?",
+          "resposta": "",
+          "linhas_vazias": 3
+        },
+        {
+          "pergunta": "Se a regra deixar o problema passar, o que acontece?",
+          "resposta": "",
+          "linhas_vazias": 3
+        }
+      ]
+    },
+    {
+      "titulo": "Papéis",
+      "itens": [
+        {
+          "tabela": {
+            "colunas": [
+              "Nome",
+              "Papel"
+            ],
+            "linhas": []
+          }
+        }
+      ]
+    },
+    {
+      "titulo": "Plano em três janelas",
+      "itens": [
+        {
+          "tabela": {
+            "colunas": [
+              "Janela",
+              "Tempo",
+              "O que fica pronto"
+            ],
+            "larguras": [
+              2,
+              2,
+              6
+            ],
+            "linhas": [
+              [
+                "Construir",
+                "",
+                ""
+              ],
+              [
+                "Integrar",
+                "",
+                ""
+              ],
+              [
+                "Ensaiar",
+                "10 min (pitch de 4 min)",
+                ""
+              ]
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "fechamento": {
+    "titulo": "Aprovação do mentor",
+    "itens": [
+      {
+        "campo": "Mentor",
+        "resposta": ""
+      },
+      {
+        "campo": "Assinatura",
+        "resposta": ""
+      },
+      {
+        "campo": "Horário",
+        "resposta": ""
+      }
+    ]
+  }
+}
