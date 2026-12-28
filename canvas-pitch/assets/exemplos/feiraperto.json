@@ -1,0 +1,232 @@
+{
+  "titulo": "Canvas de recorte",
+  "subtitulo": "Exemplo com projeto, pessoas e situações fictícias",
+  "cabecalho": [
+    {
+      "campo": "Grupo nº",
+      "resposta": "3"
+    },
+    {
+      "campo": "Nome do projeto",
+      "resposta": "FeiraPerto"
+    },
+    {
+      "campo": "Integrantes",
+      "resposta": "Ana, Bruno, Carla e Davi"
+    },
+    {
+      "campo": "Problema",
+      "resposta": "Feirantes perdem alimentos no fim da feira porque não conseguem avisar quem mora perto."
+    },
+    {
+      "campo": "Desafio",
+      "resposta": "Como vender a sobra do dia sem dar mais trabalho a quem está na barraca?"
+    }
+  ],
+  "blocos": [
+    {
+      "titulo": "Problema em uma frase",
+      "itens": [
+        {
+          "campo": "Quem",
+          "resposta": "O feirante que trabalha sozinho na barraca"
+        },
+        {
+          "campo": "Sofre quando",
+          "resposta": "chega o fim da feira e ainda sobra mercadoria que não dura até o dia seguinte"
+        },
+        {
+          "campo": "E isso importa porque",
+          "resposta": "ele joga fora comida boa e perde parte do ganho do dia."
+        }
+      ]
+    },
+    {
+      "titulo": "Público e o momento em que sofre",
+      "itens": [
+        {
+          "pergunta": "Quem é a pessoa? (idade, rotina, como usa o app)",
+          "resposta": "Seu Jorge, 57 anos, vende frutas em três feiras por semana. Usa o celular para mensagens e PIX e não tem tempo de digitar durante o atendimento.",
+          "linhas_vazias": 3
+        },
+        {
+          "pergunta": "Em que momento ela sofre?",
+          "resposta": "Na última hora da feira, quando o movimento cai e ele precisa decidir entre baixar o preço, levar de volta ou jogar fora.",
+          "linhas_vazias": 3
+        }
+      ]
+    },
+    {
+      "titulo": "MVP: o que vamos mostrar funcionando",
+      "itens": [
+        {
+          "pergunta": "Se tivessem só 20 minutos, o que mostrariam?",
+          "resposta": "O feirante fotografa a sobra, confirma o preço sugerido e a oferta aparece para um morador da região, que faz a reserva.",
+          "linhas_vazias": 4
+        },
+        {
+          "pergunta": "Momento central da demonstração:",
+          "resposta": "A reserva do morador chega na tela do feirante segundos depois da foto.",
+          "linhas_vazias": 2
+        }
+      ]
+    },
+    {
+      "titulo": "O que fica de fora",
+      "itens": [
+        {
+          "pergunta": "O que foi cortado e não aparece na demo?",
+          "resposta": [
+            "Pagamento dentro do app",
+            "Entrega em casa",
+            "Cadastro completo do feirante",
+            "Avaliações e comentários"
+          ],
+          "linhas_vazias": 5
+        }
+      ]
+    },
+    {
+      "titulo": "Regra de decisão, versão 1",
+      "itens": [
+        {
+          "campo": "SE",
+          "resposta": "falta uma hora ou menos para o fim da feira"
+        },
+        {
+          "campo": "E",
+          "resposta": "o feirante confirmou a foto e o preço"
+        },
+        {
+          "campo": "ENTÃO",
+          "resposta": "publicar a oferta para moradores a até 2 km."
+        },
+        {
+          "pergunta": "O que a pessoa faz? Quem é avisado?",
+          "resposta": "O feirante só toca em Confirmar. Os moradores próximos recebem o aviso, e o feirante é avisado a cada reserva.",
+          "linhas_vazias": 3
+        },
+        {
+          "pergunta": "Onde a regra fica (componente)?",
+          "opcoes": [
+            "App do cliente",
+            "Servidor",
+            "Serviço antifraude",
+            "Outro"
+          ],
+          "marcadas": [
+            "Servidor"
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Segurança x facilidade",
+      "itens": [
+        {
+          "pergunta": "Onde a solução do grupo fica?",
+          "escala": {
+            "de": "Proteção demais",
+            "ate": "Proteção de menos",
+            "pontos": 5,
+            "marca": 4
+          }
+        },
+        {
+          "pergunta": "Se a regra barrar uma oferta legítima, o que acontece?",
+          "resposta": "O feirante vê o motivo na tela e pode publicar mesmo assim com um toque.",
+          "linhas_vazias": 3
+        },
+        {
+          "pergunta": "Se a regra deixar passar uma oferta errada, o que acontece?",
+          "resposta": "O morador chega e não encontra o produto. Ele avisa pelo app e a oferta sai do ar na hora.",
+          "linhas_vazias": 3
+        }
+      ]
+    },
+    {
+      "titulo": "Papéis",
+      "itens": [
+        {
+          "tabela": {
+            "colunas": [
+              "Nome",
+              "Papel"
+            ],
+            "linhas": [
+              [
+                "Ana",
+                "Constrói a tela do feirante"
+              ],
+              [
+                "Bruno",
+                "Constrói o servidor e a regra"
+              ],
+              [
+                "Carla",
+                "Desenha as telas e prepara o pitch"
+              ],
+              [
+                "Davi",
+                "Constrói a tela do morador e controla o tempo"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "titulo": "Plano em três janelas",
+      "itens": [
+        {
+          "tabela": {
+            "colunas": [
+              "Janela",
+              "Tempo",
+              "O que fica pronto"
+            ],
+            "larguras": [
+              2,
+              2,
+              6
+            ],
+            "linhas": [
+              [
+                "Construir",
+                "30 min",
+                "Telas do feirante e do morador e a regra, cada uma funcionando sozinha"
+              ],
+              [
+                "Integrar",
+                "15 min",
+                "Oferta e reserva passando de uma tela para a outra"
+              ],
+              [
+                "Ensaiar",
+                "10 min (pitch de 4 min)",
+                "Dois ensaios completos com a demonstração"
+              ]
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "fechamento": {
+    "titulo": "Aprovação do mentor",
+    "itens": [
+      {
+        "campo": "Mentor",
+        "resposta": ""
+      },
+      {
+        "campo": "Assinatura",
+        "resposta": ""
+      },
+      {
+        "campo": "Horário",
+        "resposta": ""
+      }
+    ]
+  }
+}
